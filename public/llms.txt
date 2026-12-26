@@ -1,0 +1,14 @@
+# Atelier Foundry
+
+> Editorial Web Studio & Component Kit built on Next.js 16, Tailwind CSS v4, shadcn/Base UI, and automated GitHub QA gates.
+
+## Core Offerings
+- Component Kit ($149 one-time): Full Next.js + Tailwind v4 + RTL/LTR + CI starter repo.
+- Launch Sprint ($1,900 fixed-scope): 5-day editorial website design, build, QA, and live deploy.
+- Product Studio Retainer ($3,500/mo): Ongoing design system engineering and conversion updates.
+
+## Technical Stack
+- Framework: Next.js 16 (App Router, static & edge export)
+- Styling: Tailwind CSS v4, 4px spacing grid, warm alabaster (#F8F7F4) + charcoal (#18181B) + terracotta (#B8502A)
+- Typography: Instrument Serif + Inter + JetBrains Mono via next/font/google
+- QA Gates: ESLint, TypeScript strict check, DESIGN.md audit, ephemeral HTTP 200 verification
